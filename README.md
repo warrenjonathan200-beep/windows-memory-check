@@ -25,5 +25,3 @@ Open an [issue](../../issues) and say what you did and what happened. Please tak
 ## License
 
 [MIT](LICENSE): free to use, change and share. It comes with no warranty.
-
-Made with [Claude](https://claude.ai).
